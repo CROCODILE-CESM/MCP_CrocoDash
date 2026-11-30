@@ -39,7 +39,7 @@ def bundle_case(
     `crocodash fork` CLI.
 
     The bundle is also the input for run_case_in_container (cesm-runner MCP),
-    which is the fast-iteration path for running in a crocontainer without queue.
+    which is the fast-iteration path for running in CrocoDashContainer without a queue.
 
     Parameters
     ----------
